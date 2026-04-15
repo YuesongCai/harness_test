@@ -1,0 +1,79 @@
+[
+  {
+    "product_id": "FCN-TECH-2025Q2",
+    "name": "Tech Basket FCN",
+    "category": "FCN",
+    "risk_level": "Moderate",
+    "indicative_yield": 0.082,
+    "tenor_months": 6,
+    "underlyings": ["AAPL", "MSFT", "GOOG"],
+    "ki_barrier": 0.65,
+    "min_ticket_usd": 200000
+  },
+  {
+    "product_id": "FCN-FINANCIAL-2026Q2",
+    "name": "HK Financials FCN",
+    "category": "FCN",
+    "risk_level": "Moderate",
+    "indicative_yield": 0.075,
+    "tenor_months": 6,
+    "underlyings": ["0005.HK", "1299.HK", "2318.HK"],
+    "ki_barrier": 0.70,
+    "min_ticket_usd": 150000
+  },
+  {
+    "product_id": "ELI-ASIA-2026Q1",
+    "name": "Asia Equity ELI",
+    "category": "ELI",
+    "risk_level": "Moderate",
+    "indicative_yield": 0.065,
+    "tenor_months": 12,
+    "underlyings": ["MSCI Asia ex-Japan"],
+    "min_ticket_usd": 100000
+  },
+  {
+    "product_id": "BOND-HK-AAA-2027",
+    "name": "HK Gov Bond 2027",
+    "category": "Fixed Income",
+    "risk_level": "Conservative",
+    "indicative_yield": 0.038,
+    "tenor_months": 30,
+    "credit_rating": "AAA",
+    "min_ticket_usd": 50000
+  },
+  {
+    "product_id": "BOND-IG-CORP-2028",
+    "name": "IG Corporate Bond 2028",
+    "category": "Fixed Income",
+    "risk_level": "Conservative",
+    "indicative_yield": 0.052,
+    "tenor_months": 36,
+    "credit_rating": "A",
+    "min_ticket_usd": 100000
+  },
+  {
+    "product_id": "FUND-GLOBAL-EQ",
+    "name": "Global Equity Fund",
+    "category": "Fund",
+    "risk_level": "Moderate",
+    "indicative_yield": 0.072,
+    "min_ticket_usd": 10000
+  },
+  {
+    "product_id": "FUND-ASIA-HY",
+    "name": "Asia HY Bond Fund",
+    "category": "Fund",
+    "risk_level": "Moderate",
+    "indicative_yield": 0.068,
+    "min_ticket_usd": 10000
+  },
+  {
+    "product_id": "ALT-PE-2026",
+    "name": "PE Co-invest 2026",
+    "category": "Alternative",
+    "risk_level": "Aggressive",
+    "indicative_yield": 0.15,
+    "tenor_months": 84,
+    "min_ticket_usd": 500000
+  }
+]

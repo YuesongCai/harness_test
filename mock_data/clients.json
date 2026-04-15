@@ -1,0 +1,35 @@
+[
+  {
+    "tenant_id": "eam_bluepeak",
+    "client_id": "C001",
+    "name": "Wong Ka Ming",
+    "risk_profile": "Conservative",
+    "aum_range": "5M-10M HKD",
+    "investment_horizon": "5-10 years",
+    "product_preferences": ["Fixed Income", "FCN"],
+    "kyc_status": "approved",
+    "home_market": "HK"
+  },
+  {
+    "tenant_id": "eam_bluepeak",
+    "client_id": "C002",
+    "name": "Tan Li Hua",
+    "risk_profile": "Moderate",
+    "aum_range": "10M-25M HKD",
+    "investment_horizon": "3-5 years",
+    "product_preferences": ["ELI", "Fund", "Alternative"],
+    "kyc_status": "approved",
+    "home_market": "SG"
+  },
+  {
+    "tenant_id": "eam_northstar",
+    "client_id": "C100",
+    "name": "Chen Wei",
+    "risk_profile": "Aggressive",
+    "aum_range": "25M+ HKD",
+    "investment_horizon": "10+ years",
+    "product_preferences": ["Alternative", "Equity Fund"],
+    "kyc_status": "approved",
+    "home_market": "HK"
+  }
+]

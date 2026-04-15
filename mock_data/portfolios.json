@@ -1,0 +1,27 @@
+[
+  {
+    "tenant_id": "eam_bluepeak",
+    "client_id": "C001",
+    "as_of": "2026-04-01",
+    "total_market_value_hkd": 7850000,
+    "holdings": [
+      {"product_id": "BOND-HK-AAA-2027", "name": "HK Gov Bond 2027", "allocation_pct": 35, "market_value_hkd": 2747500},
+      {"product_id": "FCN-TECH-2025Q2",   "name": "Tech Basket FCN",  "allocation_pct": 20, "market_value_hkd": 1570000},
+      {"product_id": "FUND-GLOBAL-EQ",    "name": "Global Equity Fund","allocation_pct": 25, "market_value_hkd": 1962500},
+      {"product_id": "CASH-HKD",          "name": "Cash HKD",          "allocation_pct": 20, "market_value_hkd": 1570000}
+    ]
+  },
+  {
+    "tenant_id": "eam_bluepeak",
+    "client_id": "C002",
+    "as_of": "2026-04-01",
+    "total_market_value_hkd": 16200000,
+    "holdings": [
+      {"product_id": "ELI-ASIA-2026Q1",   "name": "Asia Equity ELI",   "allocation_pct": 30, "market_value_hkd": 4860000},
+      {"product_id": "FUND-ASIA-HY",      "name": "Asia HY Bond Fund", "allocation_pct": 25, "market_value_hkd": 4050000},
+      {"product_id": "ALT-PE-2026",       "name": "PE Co-invest 2026", "allocation_pct": 20, "market_value_hkd": 3240000},
+      {"product_id": "FUND-GLOBAL-EQ",    "name": "Global Equity Fund","allocation_pct": 15, "market_value_hkd": 2430000},
+      {"product_id": "CASH-USD",          "name": "Cash USD",          "allocation_pct": 10, "market_value_hkd": 1620000}
+    ]
+  }
+]
